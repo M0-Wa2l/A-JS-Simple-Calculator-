@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator test</title>
+</head>
+<body>
+    <div class="titk">
+        <h1> the calculator app </h1>
+        <p>simple basic calculator</p>
+    </div>
+   <div class="container">
+    <div class="flex">
+        <div class="nan">
+    <div class="disply">
+        <input type="text" id="jo" aria-label="ur disply" readonly>
+    </div>
+        <div class="btns">
+            <button onclick="nums(7)">7</button>
+            <button onclick="nums(8)">8</button>
+            <button onclick="nums(9)">9</button>
+
+            <button onclick="opra('+')" id="ban">+</button>
+
+            <button onclick="nums(4)">4</button>
+            <button onclick="nums(5)">5</button>
+            <button onclick="nums(6)">6</button>
+
+            <button onclick="opra('-')" id="nam">-</button>
+
+            <button onclick="nums(1)">1</button>
+            <button onclick="nums(2)">2</button>
+            <button onclick="nums(3)">3</button>
+
+            <button onclick="opra('*')" id="han">*</button>
+
+            <button onclick="nums(0)">0</button>
+            <button onclick="cleardis()">C</button>
+            <button onclick="cal('=')" id="btn">=</button>
+
+            <button onclick="opra('/')" id="van">/</button>
+        
+        </div>
+    </div>
+   </div> 
+
+<div class="window">
+    <div class="dad">
+    <div class="screen">
+        <input type="number" placeholder="First Number" id="how" >
+        <input type="number" placeholder="second Number" id="woh" >
+    </div>
+    <div class="batons">
+        <button onclick="jam('+')">+</button>
+        <button onclick="jam('-')">-</button>
+        <button onclick="jam('*')">*</button>
+        <button onclick="jam('/')">/</button>
+        <button onclick="clr()">C</button>
+    </div>
+    <div class="ruslt">
+        <small></small>
+        <input type="text" placeholder="The Result" id="wow" readonly>
+    </div>
+    </div>
+</div>
+   </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+<script src="main.js"></script>
+<script src = "next.js"></script>
+</html>
