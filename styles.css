@@ -150,3 +150,36 @@ small::before{
 .btns button:hover {
     background-color:#240d0d;
 }
+
+@media (max-width:768px) 
+{
+.container {flex-direction: column;}
+
+.flex {
+    width: 100%;
+}
+.window{
+    width: 100%;
+}
+.dad{
+    width: 90%;
+    margin: auto;
+    height: 50vh;
+    align-content: center;
+}
+.screen input {
+    margin: 10px 0;
+}
+.ruslt {
+    margin-top: 20px;
+}
+.batons button:active {
+    background-color:#5e3a09;
+}
+#ban:active,#van:active,#nam:active,#han:active{
+    background-color:#5e3a09;
+}
+.btns button:active {
+    background-color:#240d0d;
+}
+}
